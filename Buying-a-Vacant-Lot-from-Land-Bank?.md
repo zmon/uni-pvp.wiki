@@ -13,7 +13,10 @@ business, or are required to be registered as a sex offender
 * You owned property that went through Jackson County, Missouri tax foreclosure
 [this information will be in a box off to the side]
 
-# Property Search
+# Overview
+
+# Pick Property
+### Property Search
 
 [both person that has identified the property (with or without address)  and someone that does not have a 
 specific property]
@@ -28,7 +31,8 @@ proposed use.
 # If you cannot see the lot from the street, schedule a showing.  (Otherwise, skip to the next step.)
 	Contact Land Bank directly via telephone or in person
 
-# Next Step: Put Together Your Offer.
+# Apply
+### Next Step: Put Together Your Offer.
 *	Determine the price of the property
     *	Is the lot adjoining your residence? 
         *	If yes, this may qualify for the $1 "side lot" program.  http://www.kcmolandbank.org/side-lot-program.html
@@ -42,7 +46,7 @@ walls? How much will it cost to maintain the lot for three years?
 is approved.
     *	The value of this work can be taken off your "purchase price." 
 
-# Submit Your Application.
+### Submit Your Application.
 
 Apply in person and bring the following:
 *	Proof of funds
@@ -64,7 +68,9 @@ the form that applies to you and bring it with you when you apply.
     *	Application for "Side Lot Program"
 *	A completed background check form
 
-# After you submit your application:
+# After
+
+### After you submit your application:
 
 Unless your property qualifies for the "Side Lot Program," the Land Bank Board of Commissioners will 
 vote to approve or deny your purchase. You may want to attend this meeting to discuss your plans for the 
@@ -73,7 +79,9 @@ property.
 Depending on the volume of applications at the time you submit yours, this may take a few weeks to a 
 few months. Please inquire with Land Bank for additional details on this time frame.
 
-# Purchase Approved? Research Title
+# Approved
+
+### Purchase Approved? Research Title
 
 *	If you are approved to purchase, consider ordering a title report or consulting a title 
 company.
@@ -84,7 +92,7 @@ building or otherwise investing significant value into the lot.
 insurance difficult depending on the property.
 *	[link to title research guide]
 
-# The Land Bank will contact you to schedule a closing.
+### The Land Bank will contact you to schedule a closing.
 
 *	They will provide you with the closing documents:
     *	Real estate sale contract (if applicable)
@@ -98,7 +106,9 @@ automatically expire in three (3) years from the date it is signed.]
 *	You will be responsible for paying for recording fees. (Fees are determined by the 
 number of pages in each document. See a complete breakdown here.)
 
-# Last, carry out your scope of repairs.
+# Ongoing
+
+### Last, carry out your scope of repairs.
 *	Maintain your lot and pay property taxes.
 *	If there is a Deed of Trust on the property, it will last for three years from the date of 
 closing.
