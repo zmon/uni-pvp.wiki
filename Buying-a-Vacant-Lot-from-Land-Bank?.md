@@ -51,15 +51,15 @@ is approved.
 ### Submit Your Application.
 
 Apply in person and bring the following:
-*	Proof of funds
+- [ ] 	Proof of funds
     *	You can show this with a bank statement, line of credit, or some other way of 
 showing how you will pay for the repairs
-*	Application fee - $25 plus $10 per additional applicant (your spouse or another person 
+- [ ]	Application fee - $25 plus $10 per additional applicant (your spouse or another person 
 who will own the property with you) 
-*	Must be paid with a money order or cashier's check
-*	State or federal photo ID
-*	Your completed scope of repairs (see above)
-*	Your completed application. Click on the links below to find your application. Print off 
+- [ ]	Must be paid with a money order or cashier's check
+- [ ]	State or federal photo ID
+- [ ]	Your completed scope of repairs (see above)
+- [ ]	Your completed application. Click on the links below to find your application. Print off 
 the form that applies to you and bring it with you when you apply.
     *	Application for an individual or couple
     *	Application for a business or nonprofit organization
@@ -68,7 +68,7 @@ the form that applies to you and bring it with you when you apply.
                 *	If you are a Missouri nonprofit or business, this information can be found here.
         *	You might need to submit a resolution if you have a board of directors. [link to definition of corporate resolution]
     *	Application for "Side Lot Program"
-*	A completed background check form
+- [ ]	A completed background check form
 
 # After
 
