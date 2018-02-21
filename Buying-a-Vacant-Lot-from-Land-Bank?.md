@@ -4,7 +4,7 @@ Note: This is a third-party source and some information may have changed. Please
 directly for the most recent information and review its policies and procedures: 
 http://www.kcmolandbank.org/policies-procedures.html  
 
-
+(put in box on side)
 Contact Land Bank directly if you fall under one of these categories:
 * You own property with open code violations.
 * You owe property taxes.
