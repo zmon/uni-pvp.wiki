@@ -15,6 +15,8 @@ business, or are required to be registered as a sex offender
 
 # Overview
 
+Summary of steps
+
 # Pick Property
 ### Property Search
 
